@@ -2,7 +2,7 @@ You can use the latest development version published here, although we do not re
 
 If you want to do so anyway, you can follow this procedure to install the C-Support.
 
-1. Clone the repository or downloaded the code into a directory $VIMPLUGINS.
+1. Clone the repository or download the code into a directory $VIMPLUGINS.
 
 2. Go to your vim directory (containing doc/, ftplugin/, plugin/, ...) and execute: <br>
 <code>ln -s $VIMPLUGINS/autoload/mmtemplates autoload/mmtemplates</code> <br>
