@@ -18,18 +18,22 @@ Wolfgang Mehner ([github](https://github.com/WolfgangMehner)) ([Vim.org](http://
 # Installation
 
 We recommend downloading the latest versions published on vim.org (see above).
-The versions available here might be buggy!
+The versions available here might be buggy.
 
 If you really want to use the versions from the repository, [consult this](Installation).
+
+# Documentation
+
+Each plug-in comes with its own readme as well as an extensive documentation utilizing Vim's help facility.
 
 # Contributing
 
 Do you want to contribute patches/extension/...?
-- Please do so by sending use your commits per Email.
+- Please do so by sending us your commits per email.
 
 Do you want to use our template engine to write a plug-in for your favorite language and host it here?
 - Please get in touch!
 
 # License
 
-...
+Published under the [GNU General Public License, Version 2](http://www.gnu.de/documents/gpl-2.0.en.html).
