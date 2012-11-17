@@ -1,1 +1,31 @@
-Welcome to the vim-plugins wiki!
+<br>
+![Vim header](http://www.vim.org/images/vim.gif)
+
+# Welcome to the vim-plugins wiki!
+
+This repository hosts the latest development versions of various Vim plug-ins.
+
+Fritz Mehner ([github](https://github.com/FritzMehner)) ([Vim.org](http://www.vim.org/account/profile.php?user_id=169)):
+- [Bash-Support](http://www.vim.org/scripts/script.php?script_id=365): Bash IDE for Vim (not part of the repository yet)
+- [C-Support](http://www.vim.org/scripts/script.php?script_id=213): C/C++ IDE for Vim
+- [Perl-Support](http://www.vim.org/scripts/script.php?script_id=556): Perl IDE for Vim
+- [Vim-Support](http://www.vim.org/scripts/script.php?script_id=3931): Vim-Script IDE (not part of the repository yet)
+
+Wolfgang Mehner ([github](https://github.com/WolfgangMehner)) ([Vim.org](http://www.vim.org/account/profile.php?user_id=36934)):
+- Template-Support: Template engine used by the other plug-ins
+- Matlab-Support: Matlab IDE for Vim (to be published)
+
+# Installation
+
+We recommend downloading the latest versions published on vim.org (see above).
+The versions available here might be buggy!
+
+If you really want to use the versions from the repository, [consult this](Installation).
+
+# Contributing
+
+Do you want to contribute patches/extension/...?
+- Please do so by sending use your commits per Email.
+
+Do you want to use our template engine to write a plug-in for your favorite language and host it here?
+- Please get in touch!
