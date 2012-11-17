@@ -1,5 +1,5 @@
 <br>
-![Vim header](http://www.vim.org/images/vim.gif)
+![Vim - The editor!](http://www.vim.org/images/vim.gif)
 
 # Welcome to the vim-plugins wiki!
 
@@ -29,3 +29,7 @@ Do you want to contribute patches/extension/...?
 
 Do you want to use our template engine to write a plug-in for your favorite language and host it here?
 - Please get in touch!
+
+# License
+
+...
