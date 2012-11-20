@@ -20,7 +20,7 @@ Wolfgang Mehner ([github](https://github.com/WolfgangMehner)) ([Vim.org](http://
 We recommend downloading the latest versions published on vim.org (see above).
 The versions available here might be buggy.
 
-If you really want to use the versions from the repository, [consult this](Installation).
+If you really want to use the versions from the repository, [consult this](wiki/Installation).
 
 # Documentation
 
