@@ -6,16 +6,16 @@
 This repository hosts the latest development versions of various Vim plug-ins.
 
 Fritz Mehner ([github](https://github.com/FritzMehner)) ([Vim.org](http://www.vim.org/account/profile.php?user_id=169)):
-- AWK-Support: AWK IDE for Vim
+- [AWK-Support](http://www.vim.org/scripts/script.php?script_id=4415): AWK IDE for Vim
 - [Bash-Support](http://www.vim.org/scripts/script.php?script_id=365): Bash IDE for Vim (not part of the repository yet)
 - [C-Support](http://www.vim.org/scripts/script.php?script_id=213): C/C++ IDE for Vim
-- LaTeX-Support: LaTeX IDE for Vim
+- [LaTeX-Support](http://www.vim.org/scripts/script.php?script_id=4405): LaTeX IDE for Vim
 - [Perl-Support](http://www.vim.org/scripts/script.php?script_id=556): Perl IDE for Vim
 - [Vim-Support](http://www.vim.org/scripts/script.php?script_id=3931): Vim-Script IDE
 
 Wolfgang Mehner ([github](https://github.com/WolfgangMehner)) ([Vim.org](http://www.vim.org/account/profile.php?user_id=36934)):
 - Template-Support: Template engine used by the other plug-ins
-- Git-Support: Manage Git repositories from within Vim
+- [Git-Support](http://www.vim.org/scripts/script.php?script_id=4497): Manage Git repositories from within Vim
 - Matlab-Support: Matlab IDE for Vim (to be published)
 
 # Installation
