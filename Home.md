@@ -7,7 +7,7 @@ This repository hosts the latest development versions of various Vim plug-ins.
 
 Fritz Mehner ([github](https://github.com/FritzMehner)) ([Vim.org](http://www.vim.org/account/profile.php?user_id=169)):
 - [AWK-Support](http://www.vim.org/scripts/script.php?script_id=4415): AWK IDE for Vim
-- [Bash-Support](http://www.vim.org/scripts/script.php?script_id=365): Bash IDE for Vim (not part of the repository yet)
+- [Bash-Support](http://www.vim.org/scripts/script.php?script_id=365): Bash IDE for Vim
 - [C-Support](http://www.vim.org/scripts/script.php?script_id=213): C/C++ IDE for Vim
 - [LaTeX-Support](http://www.vim.org/scripts/script.php?script_id=4405): LaTeX IDE for Vim
 - [Perl-Support](http://www.vim.org/scripts/script.php?script_id=556): Perl IDE for Vim
@@ -27,12 +27,15 @@ If you really want to use the versions from the repository, [consult this](wiki/
 
 # Documentation
 
-Each plug-in comes with its own readme as well as an extensive documentation utilizing Vim's help facility.
+Each plug-in comes with its own readme as well as an extensive documentation utilizing Vim's help facility. For example: <br>
+<code>:help c-support</code> <br>
+<code>:help git-support</code>
 
 # Contributing
 
 Do you want to contribute patches/extension/...?
-- Please do so by sending us your commits per email.
+- Please do so by sending us your pull requests.
+- ... or by sending us your commits per email.
 
 Do you want to use our template engine to write a plug-in for your favorite language and/or host it here?
 - Please get in touch!
