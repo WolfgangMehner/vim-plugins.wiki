@@ -37,8 +37,7 @@ Do you want to contribute patches/extension/...?
 - Please do so by sending us your pull requests.
 - ... or by sending us your commits per email.
 
-Do you want to use our template engine to write a plug-in for your favorite language and/or host it here?
-- Please get in touch!
+Please have a look [here](wiki/Contributing).
 
 # License
 
