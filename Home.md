@@ -1,4 +1,5 @@
 <br>
+
 ![Vim - The editor!](https://vim.sourceforge.io/images/vim.gif)
 
 # Welcome to the vim-plugins wiki!
