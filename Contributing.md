@@ -8,10 +8,11 @@ Please keep in mind that we strive for a certain level of quality, and that we w
 
 Please keep to our rules for commit messages:
 
-    Some-Support: Short description
+    Some-Support: Add a short description
     
-    - Change number one.
-    - Change number two.
+    - Add feature number one.
+    - Change behavior number two.
+    - Fix problem number two.
     - Minor changes.
     - Documentation.
 
